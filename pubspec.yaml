@@ -1,0 +1,24 @@
+name: netguard
+description: "Transforme seu smartphone em uma central de segurança Wi-Fi com este aplicativo Flutter, que escaneia redes próximas, mede a força do sinal e identifica vulnerabilidades para manter sua conexão protegida."
+publish_to: "none"
+version: 1.0.0
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.1.0
+  wifi_scan: 0.4.1+2
+  permission_handler: ^12.0.0
+  shared_preferences: ^2.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
